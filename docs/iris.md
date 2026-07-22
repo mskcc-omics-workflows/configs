@@ -44,7 +44,8 @@ The IRIS config provides several optional parameters to customize job submission
 - `--isolated`: Set to `true` to restrict jobs to only the specified partition (default: `false`)
 - `--short_queue`: Set the SLURM queue for short CPU jobs (default: `cpushort`)
 - `--short_queue_hours`: Set the maximum runtime, in hours, for jobs sent to the short CPU queue (default: `2`)
-- `--fail_fast`: Set to `true` to stop the workflow after the first task fails (default: `false`)
+- `--fail_mode`: On failure set `ignore` to continue, `finish` to complete with no new jobs, or `terminate` to stop. (default: `ignore`)
+- `--retry_count`: Set the max retry count (default: `3`)
 
 ### Example Commands
 
